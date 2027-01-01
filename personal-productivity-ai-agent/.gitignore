@@ -1,0 +1,25 @@
+target/
+.idea/
+.vscode/
+*.iml
+.env
+.DS_Store
+# Environment variables and secrets
+.env
+**/.env
+*.env
+
+# Java / Maven
+**/target/
+*.class
+
+# React / Node
+**/node_modules/
+**/dist/
+
+# IDE files
+.vscode/
+.idea/
+
+# Logs
+*.log
